@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-02",
+  "totalCards": 257,
+  "banks": 42,
+  "extractedDetails": 256,
+  "feeDetails": 254,
+  "ratesDetails": 250,
+  "travelDetails": 218,
+  "cardTypeDetails": 236,
+  "otherDetails": 173,
+  "originalImagesPublished": 0,
+  "referenceOffers": 48,
+  "bankSourceOffers": 2,
+  "missingDetails": [
+    {
+      "id": "bangladesh-krishi-bank-bkb-general-credit-card",
+      "name": "BKB General Credit Card",
+      "source": "https://cardcompare.bd/cards/8"
+    }
+  ]
+}

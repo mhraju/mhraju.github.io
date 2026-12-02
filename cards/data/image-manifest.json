@@ -1,0 +1,2058 @@
+[
+  {
+    "card_id": "ab-bank-plc-ab-bank-gold-mastercard",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ab-bank-plc-ab-bank-titanium-mastercard",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ab-bank-plc-ab-bank-world-mastercard",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "al-arafah-islami-bank-plc-aibl-la-riba-islamic-credit-card-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "al-arafah-islami-bank-plc-aibl-la-riba-islamic-credit-card-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "al-arafah-islami-bank-plc-aibl-la-riba-islamic-credit-card-silver",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bangladesh-commerce-bank-ltd-bcb-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bangladesh-krishi-bank-bkb-general-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bank-asia-plc-bank-asia-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "bank-asia-plc-bank-asia-platinum-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bank-asia-plc-bank-asia-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bank-asia-plc-bank-asia-silver-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bank-asia-plc-bank-asia-world-elite-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "basic-bank-basic-bank-visa-credit-classic",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "basic-bank-basic-bank-visa-credit-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "basic-bank-basic-bank-visa-credit-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "basic-bank-basic-bank-visa-credit-platinum-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bengal-commercial-bank-plc-bengal-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bengal-commercial-bank-plc-bengal-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "bengal-commercial-bank-plc-bengal-prothoma-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-corporate-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-diners-club-emerald-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-erq-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-gold-flexi-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-mastercard-millennial-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-mastercard-tara-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-rfcd-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-visa-cashback-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-visa-infinite-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-visa-platinum-flexi-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "brac-bank-plc-brac-bank-visa-tara-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "citizens-bank-plc-czb-visa-platinum-general",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "citizens-bank-plc-czb-visa-platinum-vip",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "citizens-bank-plc-czb-visa-platinum-women-s",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-biman-bangladesh-airlines-american-express-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-alo-american-express-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-american-express-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-american-express-gold-fc-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-american-express-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-american-express-platinum-fc-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-amex-corporate-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-amex-corporate-card-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-amex-corporate-fc-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-amex-corporate-fc-card-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-blue-american-express-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-fc-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-islamic-blue-american-express-card",
+    "image_url": "https://islamic.thecitybank.com/public/assets/cards/thumb_city-islamic-blue-card.png",
+    "image_source_url": "https://islamic.thecitybank.com/cards/the-city-islamic-gold-american-express-card",
+    "reuse_permission": "unknown_not_authorized",
+    "downloaded": false,
+    "missing_reason": null
+  },
+  {
+    "card_id": "city-bank-plc-city-islamic-gold-american-express-card",
+    "image_url": "https://islamic.thecitybank.com/public/assets/cards/1629195496_city-islamic-gold-card.png",
+    "image_source_url": "https://islamic.thecitybank.com/cards/the-city-islamic-gold-american-express-card",
+    "reuse_permission": "unknown_not_authorized",
+    "downloaded": false,
+    "missing_reason": null
+  },
+  {
+    "card_id": "city-bank-plc-city-mastercard-world-elite-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-visa-infinite-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-city-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-the-agora-american-express-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "city-bank-plc-university-of-dhaka-american-express-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "community-bank-bangladesh-plc-community-bank-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "community-bank-bangladesh-plc-community-bank-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-aroni-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-bip-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-bip-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-buet-graduate-club-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-dhaka-club-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-gp-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-gp-tayyebah-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-green-delta-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-green-delta-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-gulshan-club-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-icab-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-icmab-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-siemens-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-tayyebah-islamic-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-tayyebah-islamic-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-uttara-club-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-visa-gold-dual-international-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dhaka-bank-plc-dhaka-bank-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dutch-bangla-bank-plc-dbbl-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "dutch-bangla-bank-plc-dbbl-platinum-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "dutch-bangla-bank-plc-dbbl-signature-world-diamond-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-corporate-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-diners-club-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-f-x-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-forces-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-infiniti-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-signature-light-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-unionpay-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-women-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "eastern-bank-plc-ebl-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ific-bank-plc-ific-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ific-bank-plc-ific-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "islami-bank-bangladesh-plc-khidmah-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "islami-bank-bangladesh-plc-khidmah-mastercard-world",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "islami-bank-bangladesh-plc-khidmah-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "islami-bank-bangladesh-plc-khidmah-priority-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "islami-bank-bangladesh-plc-khidmah-visa-signature",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "jamuna-bank-plc-jamuna-bank-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "jamuna-bank-plc-jamuna-bank-visa-dual-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "jamuna-bank-plc-jamuna-bank-visa-local-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "jamuna-bank-plc-jamuna-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "jamuna-bank-plc-jamuna-bank-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "janata-bank-mastercard-local",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "janata-bank-visa-card-local",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-fc-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-fc-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-visa-green-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-visa-silver-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "meghna-bank-plc-meghna-visa-women-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-taqwa-islamic-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-taqwa-islamic-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-visa-international-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-visa-local-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-visa-local-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mercantile-bank-plc-mbl-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "midland-bank-plc-mdb-digital-secured-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "midland-bank-plc-mdb-visa-gold-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "midland-bank-plc-mdb-visa-platinum-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "modhumoti-bank-plc-visa-dual-classic",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "modhumoti-bank-plc-visa-dual-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "modhumoti-bank-plc-visa-dual-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-business-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-diamond-signature-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-fc-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "mutual-trust-bank-plc-mtb-platinum-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-mastercard-classic-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-mastercard-gold-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-mastercard-platinum-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-visa-classic-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-visa-gold-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "national-bank-plc-visa-platinum-dual",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-parama-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-visa-classic-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-visa-gold-dual-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-visa-gold-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "ncc-bank-plc-ncc-bank-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-pearl-premium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-pearl-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-corporate-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-islamic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrb-bank-plc-nrb-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrbc-bank-plc-classic-dual-currency",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrbc-bank-plc-co-brand-health-card-narayana",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrbc-bank-plc-gold-dual-currency",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "nrbc-bank-plc-platinum-dual-currency",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "one-bank-plc-one-bank-anannya-women-s-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "one-bank-plc-one-bank-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "one-bank-plc-one-bank-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "one-bank-plc-one-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-classic-international",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-hasanah-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-hasanah-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-jcb-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-visa-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-visa-gold-international",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-visa-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-visa-platinum-international",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-world-mastercard",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-prime-bank-world-mastercard-international",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "prime-bank-plc-zero-by-prime-bank",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-corporate-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "pubali-bank-plc-pubali-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sammilito-islami-bank-visa-islamic-credit-card-dual-classic",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sammilito-islami-bank-visa-islamic-credit-card-dual-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sammilito-islami-bank-visa-islamic-credit-card-dual-platinum",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sammilito-islami-bank-visa-islamic-credit-card-local-classic",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sammilito-islami-bank-visa-islamic-credit-card-local-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sbac-bank-plc-sbac-bank-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sbac-bank-plc-sbac-bank-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sbac-bank-plc-sbac-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shahjalal-islami-bank-plc-sjibl-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shahjalal-islami-bank-plc-sjibl-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shahjalal-islami-bank-plc-sjibl-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shahjalal-islami-bank-plc-sjibl-visa-platinum-erq-rfcd-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shimanto-bank-plc-shimanto-bank-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shimanto-bank-plc-shimanto-bank-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "shimanto-bank-plc-shimanto-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sonali-bank-sonali-bank-dual-currency-visa-gold",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "sonali-bank-sonali-bank-dual-currency-visa-silver",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-anupoma-platinum-dual-ladies-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-classic-dual-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-classic-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-gold-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-instasure-healthcare-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-platinum-dual-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-platinum-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-standard-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-tijarah-islamic-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-tijarah-islamic-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-tijarah-islamic-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-tijarah-islamic-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-tijarah-islamic-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "southeast-bank-plc-southeast-bank-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-bank-plc-tijarah-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-bank-plc-tijarah-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-rewards-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "No card image seen on the reference detail page; official bank page not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-saadiq-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-saadiq-green-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-saadiq-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-simply-cash-mastercard-titanium-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-smart-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-standard-chartered-metlife-assurance-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-visa-international-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "standard-chartered-bank-visa-silver-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-classic-mastercard-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-classic-visa-international-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-classic-visa-local-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-mastercard-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-mastercard-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-visa-platinum-international-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "the-premier-bank-plc-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-sena-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-visa-platinum-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "trust-bank-plc-tbl-visa-signature-plus-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-business-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-erq-rfcd-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-master-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-master-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-master-platinum-credit-card-lounge-key",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-mastercard-world-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-visa-classic-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-visa-gold-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-visa-platinum-credit-card-priority-pass",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "united-commercial-bank-plc-ucb-visa-signature-credit-card",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  },
+  {
+    "card_id": "uttara-bank-plc-uttara-bank-visa-credit-card-dual-currency",
+    "image_url": null,
+    "image_source_url": null,
+    "reuse_permission": null,
+    "downloaded": false,
+    "missing_reason": "Not searched"
+  }
+]

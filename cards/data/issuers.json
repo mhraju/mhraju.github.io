@@ -1,0 +1,282 @@
+{
+  "updated": "2026-12-02",
+  "basis": "Bangladesh Bank August 2026 credit/debit/prepaid issuer table; directory names are not individually verified current product catalogs",
+  "issuers": [
+    {
+      "id": "issuer-1",
+      "name": "AB Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-2",
+      "name": "Al-Arafah Islami Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-3",
+      "name": "BASIC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-4",
+      "name": "BRAC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-5",
+      "name": "Bangladesh Commerce Bank Limited",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-6",
+      "name": "Bangladesh Krishi Bank",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-7",
+      "name": "Bank Asia PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-8",
+      "name": "Bengal Commercial Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-9",
+      "name": "Citizens Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-10",
+      "name": "City Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-11",
+      "name": "Community Bank Bangladesh PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-12",
+      "name": "Dhaka Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-13",
+      "name": "Dutch-Bangla Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-14",
+      "name": "Eastern Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-15",
+      "name": "IFIC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-16",
+      "name": "Islami Bank Bangladesh PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-17",
+      "name": "Jamuna Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-18",
+      "name": "Janata Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-19",
+      "name": "Meghna Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-20",
+      "name": "Mercantile Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-21",
+      "name": "Midland Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-22",
+      "name": "Modhumoti Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-23",
+      "name": "Mutual Trust Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-24",
+      "name": "NCC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-25",
+      "name": "NRB Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-26",
+      "name": "NRBC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-27",
+      "name": "National Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-28",
+      "name": "ONE Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-29",
+      "name": "Prime Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-30",
+      "name": "Pubali Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-31",
+      "name": "SBAC Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-32",
+      "name": "Shahjalal Islami Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-33",
+      "name": "Shimanto Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-34",
+      "name": "Sonali Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-35",
+      "name": "Southeast Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-36",
+      "name": "Standard Chartered Bank",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-37",
+      "name": "The Premier Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-38",
+      "name": "Trust Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-39",
+      "name": "United Commercial Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-40",
+      "name": "Uttara Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-41",
+      "name": "Commercial Bank of Ceylon PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-42",
+      "name": "LankaBangla Finance PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-43",
+      "name": "Sammilito Islami Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-44",
+      "name": "Standard Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-45",
+      "name": "Social Islami Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    },
+    {
+      "id": "issuer-46",
+      "name": "EXIM Bank PLC",
+      "coverage": "directory",
+      "source": "https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19"
+    }
+  ]
+}

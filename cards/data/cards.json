@@ -19,7 +19,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     },
     {
       "id": "ebl-visa-gold",
@@ -39,7 +41,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     },
     {
       "id": "ebl-visa-platinum",
@@ -59,7 +63,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     },
     {
       "id": "ebl-mastercard-world",
@@ -79,7 +85,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     },
     {
       "id": "ebl-visa-infinite",
@@ -99,7 +107,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     },
     {
       "id": "ebl-stellar-signature",
@@ -119,7 +129,9 @@
       "cashback": null,
       "source": "https://www.ebl.com.bd/retail/EBL-Cards",
       "verifiedAt": "2026-12-02",
-      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges.",
+      "imageUrl": null,
+      "imageStatus": "illustration"
     }
   ]
 }

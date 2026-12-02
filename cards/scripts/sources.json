@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "brac-visa-bata-voucher-2026",
+      "kind": "offer",
+      "bank": "BRAC Bank",
+      "url": "https://www.bracbank.com/en/page/visa-credit-card-bdt-15000-spend-offer",
+      "title": "Bata voucher for eligible BRAC Visa credit cardholders",
+      "merchant": "Bata",
+      "category": "Shopping",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-09",
+      "terms": [
+        "15,000",
+        "1,000"
+      ]
+    },
+    {
+      "id": "brac-tara-fee-waiver-2026",
+      "kind": "offer",
+      "bank": "BRAC Bank",
+      "url": "https://www.bracbank.com/en/page/get-your-first-year-annual-fee-waived-on-all-tara-credit-cards-issued-in-november-and-december-2026",
+      "title": "First-year annual fee waiver on new TARA credit cards",
+      "merchant": "BRAC Bank",
+      "category": "Other",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-31",
+      "terms": [
+        "TARA",
+        "waived"
+      ]
+    },
+    {
+      "id": "ebl-cards-catalog",
+      "kind": "catalog",
+      "bank": "Eastern Bank PLC",
+      "url": "https://www.ebl.com.bd/retail/EBL-Cards"
+    }
+  ]
+}

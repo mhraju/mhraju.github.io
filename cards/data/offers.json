@@ -1,0 +1,31 @@
+{
+  "updated": "2026-12-02",
+  "offers": [
+    {
+      "id": "brac-visa-bata-voucher-2026",
+      "bank": "BRAC Bank",
+      "merchant": "Bata",
+      "title": "Bata voucher for eligible BRAC Visa credit cardholders",
+      "category": "Shopping",
+      "description": "Eligible selected cardholders spending BDT 15,000 during the campaign can receive a BDT 1,000 Bata voucher. Selection and exclusions apply; see official terms.",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-09",
+      "verifiedAt": "2026-12-02",
+      "source": "https://www.bracbank.com/en/page/visa-credit-card-bdt-15000-spend-offer",
+      "status": "verified"
+    },
+    {
+      "id": "brac-tara-fee-waiver-2026",
+      "bank": "BRAC Bank",
+      "merchant": "BRAC Bank",
+      "title": "First-year annual fee waiver on new TARA credit cards",
+      "category": "Other",
+      "description": "Unconditional first-year annual fee waiver on eligible TARA credit cards issued during November–December 2026. See official conditions.",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-31",
+      "verifiedAt": "2026-12-02",
+      "source": "https://www.bracbank.com/en/page/get-your-first-year-annual-fee-waived-on-all-tara-credit-cards-issued-in-november-and-december-2026",
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "updated": "2026-12-02",
+  "cards": [
+    {
+      "id": "ebl-visa-classic",
+      "bank": "Eastern Bank PLC",
+      "name": "EBL Visa Classic Credit Card",
+      "network": "Visa",
+      "tier": "Classic",
+      "categories": [
+        "Rewards"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    },
+    {
+      "id": "ebl-visa-gold",
+      "bank": "Eastern Bank PLC",
+      "name": "EBL Visa Gold Credit Card",
+      "network": "Visa",
+      "tier": "Gold",
+      "categories": [
+        "Rewards"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    },
+    {
+      "id": "ebl-visa-platinum",
+      "bank": "Eastern Bank PLC",
+      "name": "EBL Visa Platinum Credit Card",
+      "network": "Visa",
+      "tier": "Platinum",
+      "categories": [
+        "Rewards"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    },
+    {
+      "id": "ebl-mastercard-world",
+      "bank": "Eastern Bank PLC",
+      "name": "Mastercard World Credit Card",
+      "network": "Mastercard",
+      "tier": "World",
+      "categories": [
+        "Premium"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    },
+    {
+      "id": "ebl-visa-infinite",
+      "bank": "Eastern Bank PLC",
+      "name": "Visa Infinite Credit Card",
+      "network": "Visa",
+      "tier": "Infinite",
+      "categories": [
+        "Premium"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    },
+    {
+      "id": "ebl-stellar-signature",
+      "bank": "Eastern Bank PLC",
+      "name": "EBL Stellar Signature Credit Card",
+      "network": "Visa",
+      "tier": "Signature",
+      "categories": [
+        "Premium"
+      ],
+      "minLimit": null,
+      "maxLimit": null,
+      "annualFee": null,
+      "interestRate": null,
+      "income": null,
+      "lounge": null,
+      "cashback": null,
+      "source": "https://www.ebl.com.bd/retail/EBL-Cards",
+      "verifiedAt": "2026-12-02",
+      "note": "Card listing confirmed on issuer website; financial figures require current official schedule of charges."
+    }
+  ]
+}

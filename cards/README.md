@@ -1,31 +1,30 @@
-# Card Manager BD — automated source monitoring and GitHub Pages
+# Card Manager BD — expanded directory and UI (December 2026)
 
-## Deployment
-Copy the **contents** of this folder into the root of `mhraju.github.io` repository, including hidden `.github/workflows/update-data.yml`. GitHub Settings → Pages → Deploy from branch → `main` / root. These paths then work:
-- https://mhraju.github.io/card-offers.html
-- https://mhraju.github.io/card-compare.html
+## Upload to `mhraju.github.io/cards/`
+
+Upload **the contents of this folder** to `/cards/` in your existing `mhraju.github.io` repository, keeping the directory structure. Do not overwrite unrelated root-level assets or your existing `index.html`.
+
+URLs:
+- `https://mhraju.github.io/cards/offer.html`
+- `https://mhraju.github.io/cards/compare.html`
+
+Legacy aliases `card-offers.html` and `card-compare.html` are also included inside `/cards/`.
+
+## Data coverage and provenance
+
+- `data/issuers.json`: expanded **issuer directory**, using Bangladesh Bank's August 2026 card-service issuer statistics as a baseline: https://www.bb.org.bd/pub/monthly/creditcard/august%2C%202026_upload.pdf#page=19 . **Not a claim of 46 individually verified product catalogs.** Institution names and reorganizations may have changed since the publication.
+- `data/cards.json`: only the six previously documented EBL product entries; unknown financial values remain null. These are not a complete catalog.
+- `data/offers.json`: two previously documented BRAC campaigns, shown only while within their verified date range.
+- `assets/card-placeholder.svg`: clearly labeled **illustration**, not an actual issuer card image. For real product images, add a verified issuer-owned HTTPS image URL as `imageUrl` to the relevant card record; ensure reuse is permitted. The interface automatically falls back to illustration.
 
 ## Automation
-GitHub Actions runs twice a day (02:17 and 14:17 UTC) and on manual dispatch. It fetches allowlisted **official bank-owned** pages in `scripts/sources.json`, monitors verified promotional conditions, detects newly listed cards, filters expired offers, and writes `data/source-status.json` and `data/review-queue.json`. The workflow commits data if the repository permits Actions write access. Enable **Settings → Actions → General → Workflow permissions → Read and write permissions** if required. GitHub may delay or disable scheduled workflows in inactive repositories.
 
-### Source safety and editorial review
-- Existing offers were checked against official BRAC Bank sources on 2026-12-02. No current fee or rate is guessed.
-- Only manually reviewed offers with still-matching source terms are published. A changed source is flagged `needs_review` and hidden, not blindly republished.
-- Card catalog is seeded from EBL's public card catalog; new card headings are added to the review queue, not automatically displayed as verified financial products.
-- To approve a new card, review the issuer page and add it to `data/cards.json` with correct bank/name/network/tier/source. Leave unverified financial figures `null`.
-- To approve an offer, check issuer's exact eligibility, merchant, campaign start/end and exclusions. Add a unique ID and fields to `data/offers.json` with `status: verified`, then register its official source and distinctive term tokens in `scripts/sources.json`. A new offer is **not** automatically approved from an arbitrary web page.
-- Existing offer dates are never automatically extended; manually review any extension.
-- For bank sources that are PDFs, image-only, require JavaScript or block automated requests, use a permitted API/feed or manual review. This version does not bypass bot protection, scrape competitors or guarantee coverage of all Bangladesh banks.
-- Respect each site's terms and robots rules before enabling a new source. Reduce fetch frequency if required.
+Existing `.github/workflows/update-data.yml` and `scripts/collect.py` are retained. They monitor the three configured sources and flag changes for review. They **do not automatically scrape all banks or publish unverified card terms**. Add each new official bank URL and source-specific extractor only after verifying page access, terms and image rights.
 
-## Run locally
-```bash
-python -m pip install -r scripts/requirements.txt
-python -m unittest discover -s tests -v
-python scripts/collect.py
-python -m http.server 8000
-```
-Open http://localhost:8000/card-offers.html and http://localhost:8000/card-compare.html.
+**Important when deploying in `/cards/`:** GitHub Actions workflows must reside at the **repository root** `.github/workflows/`, not `/cards/.github/workflows/`. The existing collector assumes its data and scripts are adjacent to the script, so it can work in `/cards/` after updating the workflow paths to `cards/scripts/...`, `cards/tests/...`, `cards/data/...`.
 
-## Data privacy
-Static pages do not receive local card numbers, CVVs, PINs or any SQLite records from Flutter. They fetch only public JSON. This pipeline is **source monitoring + guarded publishing**, not comprehensive automatic extraction of every offer in Bangladesh. Source status and review queue expose failures and candidates for human verification.
+The provided workflow has been rewritten for the `/cards/` subdirectory and must be copied separately to the repository-root `.github/workflows/update-card-data.yml`.
+
+## Limitations
+
+No live bank scraping or deployment was executed as part of this UI update. Existing offer terms and card listings need regular verification. Do not claim comprehensive bank/product coverage based on the issuer directory count.

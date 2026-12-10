@@ -89,3 +89,80 @@ function renderOffers(){const q=($('#offerSearch')?.value||'').trim().toLowerCas
 function setupOffers(){bankOptions($('#offerBank'),offers);$('#offerSearch').addEventListener('input',renderOffers);$('#offerBank').addEventListener('change',renderOffers);$('#offerStatus').addEventListener('change',renderOffers);$$('[data-offer-cat]').forEach(b=>b.onclick=()=>{offerCategory=b.dataset.offerCat;$$('[data-offer-cat]').forEach(x=>x.classList.toggle('active',x===b));renderOffers()});renderOffers()}
 function setupHome(){$('#statCards').textContent=cards.length;$('#statBanks').textContent=issuers.length;$('#statDetailed').textContent=cards.filter(c=>c.detail_status==='extracted').length;$('#statOffers').textContent=offers.length;const top=[...issuers].sort((a,b)=>(b.card_count||0)-(a.card_count||0)).slice(0,8);$('#homeBanks').innerHTML=top.map(b=>`<a href="compare.html?bank=${encodeURIComponent(b.name)}" class="bank-preview"><span class="bank-logo">${safe(b.name.slice(0,2).toUpperCase())}</span><span><b>${safe(b.name)}</b><small>${b.card_count||cards.filter(c=>c.bank===b.name).length} listed cards</small></span></a>`).join('')}
 setupShell();contactPanel();loadData().then(()=>{if(page==='compare')setupCompare();else if(page==='offers')setupOffers();else setupHome()}).catch(fail);
+
+
+// V7 floating utilities. Store links are intentionally not the example apps
+// shown in user-provided screenshots; configure YOUR app in data/site-config.json.
+function cmTogglePanel(tab,panel,open){
+  const value=Boolean(open); tab.setAttribute('aria-expanded',String(value));
+  panel.setAttribute('aria-hidden',String(!value));panel.classList.toggle('cm-open',value);
+}
+function cmFloatingControls(){
+  const fxTab=document.querySelector('#fxTab'),fx=document.querySelector('#fxPanel');
+  const appTab=document.querySelector('#appInstallTab'),app=document.querySelector('#appInstallPanel');
+  if(!fxTab||!fx||!appTab||!app)return;
+  const setFx=x=>{cmTogglePanel(fxTab,fx,x);if(x)cmTogglePanel(appTab,app,false)};
+  const setApp=x=>{cmTogglePanel(appTab,app,x);if(x)cmTogglePanel(fxTab,fx,false)};
+  fxTab.addEventListener('click',()=>setFx(!fx.classList.contains('cm-open')));
+  appTab.addEventListener('click',()=>setApp(!app.classList.contains('cm-open')));
+  document.querySelector('[data-fx-close]')?.addEventListener('click',()=>setFx(false));
+  document.querySelector('[data-app-close]')?.addEventListener('click',()=>setApp(false));
+  // Desktop hover to reveal, but never require hover on touch devices.
+  const fxWidget=document.querySelector('.cm-fx-widget');
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+    let offTimer;
+    fxWidget.addEventListener('mouseenter',()=>{clearTimeout(offTimer);setFx(true)});
+    fxWidget.addEventListener('mouseleave',()=>{offTimer=setTimeout(()=>setFx(false),260)});
+  }
+  document.addEventListener('pointerdown',e=>{
+    if(!fxWidget.contains(e.target))setFx(false);
+    if(!document.querySelector('.cm-app-widget').contains(e.target))setApp(false);
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){setFx(false);setApp(false)}});
+  cmLoadRates();cmLoadAppLinks();
+}
+async function cmLoadRates(){
+  const tbody=document.querySelector('#fxRatesBody');if(!tbody)return;
+  try{
+    const response=await fetch('data/currency-rates.json',{cache:'no-store'});
+    if(!response.ok)throw Error('Rates feed unavailable');
+    const data=await response.json();
+    const byCurrency=new Map((data.rates||[]).map(r=>[r.currency,r]));
+    const fmt=value=>value!==null&&value!==undefined&&value!==''&&Number.isFinite(Number(value))&&Number(value)>0?Number(value).toFixed(4):'—';
+    tbody.innerHTML=['USD','EUR','GBP'].map(code=>{
+      const r=byCurrency.get(code)||{};
+      const date=r.source_date||((r.buy!==null&&r.buy!==undefined)?data.source_date:null);
+      const extra=date&&date!==data.source_date?` <small>(${safe(date)})</small>`:'';
+      return `<tr><th scope="row">${safe(code)}${extra}</th><td>${fmt(r.buy)}</td><td>${fmt(r.sell)}</td></tr>`;
+    }).join('');
+    const dateEl=document.querySelector('#fxRatesDate');
+    const sourceDate=data.source_date;
+    const checked=data.checked_at?` · Last checked ${safe(data.checked_at.slice(0,10))}`:'';
+    const sourceDateMs=sourceDate?Date.parse(sourceDate+'T00:00:00+06:00'):NaN;
+    const daysOld=Number.isFinite(sourceDateMs)?Math.floor((Date.now()-sourceDateMs)/86400000):null;
+    const incomplete=['USD','EUR','GBP'].some(code=>{const r=byCurrency.get(code);return !r||fmt(r.buy)==='—'||fmt(r.sell)==='—'});
+    const label=incomplete?'Partial data · Unverified currencies shown as — · ':daysOld!==null&&daysOld>3?'Older published rates · ':'';
+    dateEl.textContent=label+(sourceDate?`Published ${sourceDate}`:'Publication date unavailable')+checked;
+  }catch{
+    tbody.innerHTML='<tr><td colspan="3">Rates temporarily unavailable. Please check Bangladesh Bank.</td></tr>';
+    document.querySelector('#fxRatesDate').textContent='No verified feed available';
+  }
+}
+
+function cmStoreLink(url){
+  if(typeof url!=='string'||!url.trim())return null;
+  try{const parsed=new URL(url);return parsed.protocol==='https:'?parsed.href:null}catch{return null}
+}
+async function cmLoadAppLinks(){
+  const container=document.querySelector('#appStoreLinks');if(!container)return;
+  try{
+    const response=await fetch('data/site-config.json',{cache:'no-store'});
+    if(!response.ok)throw Error('Missing config');
+    const config=await response.json();
+    const links=[['App Store',cmStoreLink(config.app_store_url),''],['Google Play',cmStoreLink(config.google_play_url),'▶']];
+    container.innerHTML=links.map(([name,url,icon])=>url
+      ?`<a class="cm-store-btn" href="${safe(url)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">${icon}</span>${name}<span aria-hidden="true">↗</span></a>`
+      :`<div class="cm-store-btn cm-disabled" aria-disabled="true"><span aria-hidden="true">${icon}</span>${name}<small>Link not configured</small></div>`).join('');
+  }catch{container.textContent='App links are not yet configured.'}
+}
+cmFloatingControls();

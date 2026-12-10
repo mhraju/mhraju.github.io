@@ -100,3 +100,32 @@ body{font-size:15.5px;line-height:1.65}
 .trust-line{font-size:.85rem}
 }
 @media(prefers-reduced-motion:reduce){.cm-home-art .cm-hero-illustration,.cm-page-illustration img,.cm-home-art .floating-note{animation:none!important}.reveal{transition:none!important}}
+
+/* V7.2.1: Hero floating labels retain readable light surfaces in both themes.
+   These notes sit over an always-dark teal hero, so dark-mode text variables
+   must not turn their foreground white on a white surface. */
+.home-hero .cm-home-art .floating-note,
+body.dark .home-hero .cm-home-art .floating-note {
+  background: #ffffff !important;
+  color: #17343b !important;
+  border: 1px solid rgba(12, 73, 77, .12) !important;
+  box-shadow: 0 12px 30px rgba(0, 19, 29, .20) !important;
+  opacity: 1 !important;
+}
+.home-hero .cm-home-art .floating-note b,
+body.dark .home-hero .cm-home-art .floating-note b {
+  color: #17343b !important;
+  opacity: 1 !important;
+  font-weight: 750;
+}
+.home-hero .cm-home-art .floating-note small,
+body.dark .home-hero .cm-home-art .floating-note small {
+  color: #415b62 !important;
+  opacity: 1 !important;
+}
+.home-hero .cm-home-art .floating-note > span,
+body.dark .home-hero .cm-home-art .floating-note > span {
+  color: #087b76 !important;
+  background: #e3f5f0 !important;
+  opacity: 1 !important;
+}

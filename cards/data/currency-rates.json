@@ -1,0 +1,31 @@
+{
+  "source": "Bangladesh Bank",
+  "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
+  "rate_type": "Bangladesh Bank interbank USD/BDT bid/ask; BDT cross rates when verified",
+  "unit": "BDT per 1 unit of foreign currency",
+  "source_date": "2026-12-10",
+  "checked_at": null,
+  "status": "partial_official_screenshot",
+  "rates": [
+    {
+      "currency": "USD",
+      "buy": 124.73,
+      "sell": 124.75,
+      "war": 124.74,
+      "source_date": "2026-12-10"
+    },
+    {
+      "currency": "EUR",
+      "buy": null,
+      "sell": null,
+      "source_date": null
+    },
+    {
+      "currency": "GBP",
+      "buy": null,
+      "sell": null,
+      "source_date": null
+    }
+  ],
+  "note": "USD figures transcribed from the user-provided December 10 Bangladesh Bank screenshot. EUR/GBP December 10 values not yet verified; scheduled collector will populate them from the bank page."
+}

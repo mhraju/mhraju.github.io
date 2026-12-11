@@ -4,7 +4,7 @@
   "rate_type": "USD/BDT interbank bid/ask; BDT cross rates bid/ask",
   "unit": "BDT per 1 unit of foreign currency",
   "source_date": "2026-12-10",
-  "checked_at": "2026-12-10T09:15:32+00:00",
+  "checked_at": "2026-12-11T05:50:41+00:00",
   "status": "official_source_checked",
   "rates": [
     {

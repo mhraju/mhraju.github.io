@@ -78,9 +78,8 @@
 	<!--
 		Favicons
 	-->
-	<link rel="icon" type="image/x-icon" href="images/favicons/favicon.ico">
-	<link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32.png">
-	<link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png">
+	<link rel="icon" type="image/x-icon" href="images/favicons/favicon.ico?v=3">
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicons/favicon.ico?v=3">
 
 	<!-- Global site tag (gtag.js) - Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125314689-11"></script>
@@ -1051,27 +1050,6 @@
 		Main Scripts
 	-->
 	<script src="js/scripts.js"></script>
-	<script>
-		(function () {
-			var loader = document.querySelector('.preloader');
-			if (!loader) return;
-
-			function dismissLoader() {
-				if (!loader || loader.classList.contains('is-leaving')) return;
-				loader.classList.add('is-leaving');
-				window.setTimeout(function () {
-					if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
-				}, 650);
-			}
-
-			window.addEventListener('load', function () {
-				window.setTimeout(dismissLoader, 250);
-			});
-
-			// Safety fallback: never leave visitors blocked behind the loader.
-			window.setTimeout(dismissLoader, 8000);
-		}());
-	</script>
 	<script>
 		document.querySelectorAll('.works-filter-btn').forEach(function (button) {
 			button.addEventListener('click', function () {

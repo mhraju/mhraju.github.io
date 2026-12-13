@@ -33,6 +33,7 @@
 	<link rel="stylesheet" href="css/magnific-popup.css" />
 	<link rel="stylesheet" href="css/animate.css" />
 	<link rel="stylesheet" href="css/owl.carousel.css" />
+	<link rel="stylesheet" href="css/brand-loader.css" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 
@@ -77,7 +78,9 @@
 	<!--
 		Favicons
 	-->
-	<link rel="shortcut icon" href="images/favicons/favicon.ico">
+	<link rel="icon" type="image/x-icon" href="images/favicons/favicon.ico">
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png">
 
 	<!-- Global site tag (gtag.js) - Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125314689-11"></script>
@@ -95,13 +98,21 @@
 	<div class="page new-skin">
 
 		<!-- preloader -->
-		<div class="preloader">
+		<div class="preloader" role="status" aria-label="Loading website">
 			<div class="centrize full-width">
 				<div class="vertical-center">
-					<div class="spinner">
-						<div class="double-bounce1"></div>
-						<div class="double-bounce2"></div>
+					<div class="spinner brand-loader-stage" aria-hidden="true">
+						<div class="brand-loader-shadow"></div>
+						<div class="brand-loader-coin">
+							<div class="brand-loader-face brand-loader-front">
+								<img src="images/mhr-loader.webp" alt="">
+							</div>
+							<div class="brand-loader-face brand-loader-back">
+								<img src="images/mhr-loader.webp" alt="">
+							</div>
+						</div>
 					</div>
+					<div class="brand-loader-text">Loading portfolio</div>
 				</div>
 			</div>
 		</div>
@@ -1040,6 +1051,27 @@
 		Main Scripts
 	-->
 	<script src="js/scripts.js"></script>
+	<script>
+		(function () {
+			var loader = document.querySelector('.preloader');
+			if (!loader) return;
+
+			function dismissLoader() {
+				if (!loader || loader.classList.contains('is-leaving')) return;
+				loader.classList.add('is-leaving');
+				window.setTimeout(function () {
+					if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+				}, 650);
+			}
+
+			window.addEventListener('load', function () {
+				window.setTimeout(dismissLoader, 250);
+			});
+
+			// Safety fallback: never leave visitors blocked behind the loader.
+			window.setTimeout(dismissLoader, 8000);
+		}());
+	</script>
 	<script>
 		document.querySelectorAll('.works-filter-btn').forEach(function (button) {
 			button.addEventListener('click', function () {

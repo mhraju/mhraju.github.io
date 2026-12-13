@@ -9,12 +9,33 @@
 	Preloader
 */
 
-$(window).on("load", function() {
-	var preload = $('.preloader');
-	preload.find('.spinner').fadeOut(function(){
-		preload.fadeOut();
+(function () {
+	var loaderStartedAt = Date.now();
+	var minimumDisplayTime = 3000;
+	var safetyTimeout = 10000;
+	var loaderClosed = false;
+
+	function closeLoader() {
+		if (loaderClosed) return;
+		loaderClosed = true;
+
+		var preload = document.querySelector('.preloader');
+		if (!preload) return;
+
+		preload.classList.add('is-leaving');
+		window.setTimeout(function () {
+			if (preload.parentNode) preload.parentNode.removeChild(preload);
+		}, 600);
+	}
+
+	$(window).on('load', function () {
+		var elapsed = Date.now() - loaderStartedAt;
+		window.setTimeout(closeLoader, Math.max(0, minimumDisplayTime - elapsed));
 	});
-});
+
+	// Prevent a failed asset from leaving the page blocked indefinitely.
+	window.setTimeout(closeLoader, safetyTimeout);
+}());
 
 $(function () {
 	'use strict';

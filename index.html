@@ -33,7 +33,6 @@
 	<link rel="stylesheet" href="css/magnific-popup.css" />
 	<link rel="stylesheet" href="css/animate.css" />
 	<link rel="stylesheet" href="css/owl.carousel.css" />
-	<link rel="stylesheet" href="css/brand-loader.css" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
 
@@ -68,6 +67,7 @@
 	<link rel="stylesheet" href="css/new-skin/classic-skin.css" />
 	<link rel="stylesheet" href="css/template-dark/dark.css" />
 	<link rel="stylesheet" href="css/works-modern.css?v=3" />
+	<link rel="stylesheet" href="css/brand-loader.css?v=4" />
 
 
 	<!--[if lt IE 9]>
@@ -97,22 +97,12 @@
 	<div class="page new-skin">
 
 		<!-- preloader -->
-		<div class="preloader" role="status" aria-label="Loading website">
-			<div class="centrize full-width">
-				<div class="vertical-center">
-					<div class="spinner brand-loader-stage" aria-hidden="true">
-						<div class="brand-loader-shadow"></div>
-						<div class="brand-loader-coin">
-							<div class="brand-loader-face brand-loader-front">
-								<img src="images/mhr-loader.webp" alt="">
-							</div>
-							<div class="brand-loader-face brand-loader-back">
-								<img src="images/mhr-loader.webp" alt="">
-							</div>
-						</div>
+		<div class="preloader" id="mhr-preloader" role="status" aria-label="Loading website">
+			<div class="brand-loader-content">
+					<div class="brand-loader-stage" aria-hidden="true">
+						<img class="brand-loader-logo" src="images/mhr-loader.webp" alt="" width="1430" height="1100" fetchpriority="high">
 					</div>
 					<div class="brand-loader-text">Loading portfolio</div>
-				</div>
 			</div>
 		</div>
 

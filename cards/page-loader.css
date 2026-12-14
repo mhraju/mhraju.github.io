@@ -1,0 +1,32 @@
+/* Card Manager BD loading overlay — approved Visa / Mastercard demo */
+.cm-loading-overlay{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:0;background:#f7fcfb;color:#123b3d;opacity:1;visibility:visible;transition:opacity .28s ease,visibility .28s ease;isolation:isolate}
+.cm-loading-overlay.cm-loading-dark{background:#081c21;color:#f0fffc}
+.cm-loading-overlay.cm-loading-done{opacity:0;visibility:hidden;pointer-events:none}
+.cm-loading-overlay[hidden]{display:none!important}
+.cm-loading-overlay *, .cm-loading-overlay *::before{box-sizing:border-box}
+.cm-loader-stage{width:208px;height:162px;position:relative;display:grid;place-items:center}
+.cm-loader-halo{width:158px;height:158px;border-radius:50%;background:#dbf7ec;position:absolute;animation:cm-loader-pulse 1.4s ease-in-out infinite}
+.cm-loading-dark .cm-loader-halo{background:#204d4a}
+.cm-loader-stack{position:absolute;width:154px;height:107px;left:27px;top:27px}
+.cm-loader-pink,.cm-loader-green{position:absolute;width:142px;height:90px;border-radius:14px;box-shadow:0 12px 20px rgba(0,41,41,.17);transform-origin:center}
+.cm-loader-pink{left:14px;top:2px;transform:rotate(12deg) translateY(5px);background:linear-gradient(135deg,#fa60a5,#d92778);animation:cm-loader-pink 1.4s cubic-bezier(.22,.8,.28,1) infinite}
+.cm-loader-green{left:0;top:19px;transform:rotate(-5deg);background:linear-gradient(135deg,#08b77e,#007e66);animation:cm-loader-green 1.4s cubic-bezier(.22,.8,.28,1) infinite}
+.cm-loader-chip{position:absolute;left:15px;top:22px;width:27px;height:19px;background:#f5d87a;border-radius:5px;box-shadow:inset 0 0 0 2px rgba(238,175,62,.24)}
+.cm-loader-digits{position:absolute;bottom:19px;left:16px;width:70px;height:5px;border-radius:5px;background:#a9f7db}
+.cm-loader-mastercard{position:absolute;right:15px;top:18px;display:flex}
+.cm-loader-mastercard i{width:23px;height:23px;border-radius:50%;background:#eb001b;display:block}
+.cm-loader-mastercard i+i{margin-left:-9px;background:#f79e1b;opacity:.96}
+.cm-loader-visa{position:absolute;right:15px;top:13px;color:#fff;font-family:Arial,Helvetica,sans-serif;font-style:italic;font-weight:900;font-size:21px;letter-spacing:-1.3px;line-height:1;text-shadow:0 1px 2px rgba(80,0,40,.15)}
+.cm-loader-shimmer{position:absolute;inset:0;border-radius:inherit;overflow:hidden}
+.cm-loader-shimmer:before{content:'';position:absolute;left:-140%;top:-45%;width:42%;height:190%;background:rgba(255,255,255,.32);transform:rotate(22deg);animation:cm-loader-glint 1.4s ease infinite}
+.cm-loader-heading{margin:5px 0 4px;font-size:19px;letter-spacing:-.03em;font-weight:800;line-height:1.4;color:#123b3d;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+.cm-loader-heading span{color:#0aa88d}
+.cm-loader-subtitle{font-size:12px;letter-spacing:.04em;color:#627e80;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif}
+.cm-loading-dark .cm-loader-heading{color:#f0fffc}.cm-loading-dark .cm-loader-subtitle{color:#a6c5c5}
+.cm-loader-dots{display:flex;gap:6px;margin-top:18px}.cm-loader-dots span{display:block;width:6px;height:6px;border-radius:50%;background:#0fae91;animation:cm-loader-blink 1s infinite}.cm-loader-dots span:nth-child(2){animation-delay:.17s}.cm-loader-dots span:nth-child(3){animation-delay:.34s}
+@keyframes cm-loader-pink{0%{opacity:0;transform:translate(35px,-25px) rotate(25deg) scale(.85)}28%,78%{opacity:1;transform:translateY(0) rotate(12deg) scale(1)}100%{opacity:0;transform:translate(15px,-8px) rotate(15deg) scale(.96)}}
+@keyframes cm-loader-green{0%{opacity:0;transform:translate(-37px,30px) rotate(-20deg) scale(.78)}28%,78%{opacity:1;transform:translate(0,0) rotate(-5deg) scale(1)}100%{opacity:0;transform:translate(-9px,10px) rotate(-8deg) scale(.95)}}
+@keyframes cm-loader-pulse{0%,100%{transform:scale(.94);opacity:.75}55%{transform:scale(1);opacity:1}}
+@keyframes cm-loader-glint{0%,20%{left:-130%}70%,100%{left:160%}}
+@keyframes cm-loader-blink{0%,65%,100%{opacity:.25;transform:scale(.8)}35%{opacity:1;transform:scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.cm-loader-halo,.cm-loader-pink,.cm-loader-green,.cm-loader-shimmer:before,.cm-loader-dots span{animation:none!important}.cm-loading-overlay{transition:none}}

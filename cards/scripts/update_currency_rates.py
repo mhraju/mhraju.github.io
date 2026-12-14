@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import sys
 import tempfile
+import time
 from zoneinfo import ZoneInfo
 
 import requests
@@ -139,20 +140,33 @@ def parse_official_page(markup: str) -> tuple[str, list[dict]]:
 
 def refresh(output: Path = OUT, html: str | None = None) -> None:
     if html is None:
+        # Best-effort cache busting; cannot force the publisher to publish new data.
         response = requests.get(
             SOURCE,
+            params={'cm_refresh': str(int(time.time()))},
             timeout=30,
             headers={
-                'User-Agent': 'CardManagerBD/1.0 (public exchange-rate information)',
+                'User-Agent': 'Mozilla/5.0 (compatible; CardManagerBD/1.0; public FX rates)',
                 'Cache-Control': 'no-cache, no-store, max-age=0',
                 'Pragma': 'no-cache',
+                'Accept': 'text/html,application/xhtml+xml',
             },
         )
         response.raise_for_status()
         response.encoding = response.apparent_encoding or response.encoding
         html = response.text
+        print(f'HTTP {response.status_code}; fetched {response.url}', flush=True)
+        for name in ('Date', 'Age', 'X-Cache', 'CF-Cache-Status', 'Last-Modified'):
+            if response.headers.get(name):
+                print(f'HTTP {name}: {response.headers[name]}', flush=True)
     source_day, extracted = parse_official_page(html)
-    if date.fromisoformat(source_day) > datetime.now(ZoneInfo('Asia/Dhaka')).date():
+    today = datetime.now(ZoneInfo('Asia/Dhaka')).date()
+    print(f'Bangladesh Bank publication: {source_day}; Bangladesh date: {today}; '
+          f'extracted: {[r["currency"] for r in extracted]}', flush=True)
+    if date.fromisoformat(source_day) < today:
+        print(f'::notice::Source returned {source_day}, older than today ({today}). '
+              'Official rates may not have been published or response may be cached.', flush=True)
+    if date.fromisoformat(source_day) > today:
         raise ValueError('Source date is in the future')
 
     previous = {}
@@ -160,11 +174,13 @@ def refresh(output: Path = OUT, html: str | None = None) -> None:
         previous = json.loads(output.read_text(encoding='utf-8'))
     if previous.get('source') == 'Bangladesh Bank':
         if previous.get('source_date') and previous['source_date'] > source_day:
-            raise ValueError('Official page is older than the saved snapshot')
+            raise ValueError(f'Official response {source_day} is older than saved snapshot {previous["source_date"]}; snapshot preserved')
         saved_by_code = {r['currency']: r for r in previous.get('rates', []) if isinstance(r, dict) and r.get('currency') in CURRENCIES}
     else:
         saved_by_code = {}
 
+    if previous.get('source_date') == source_day:
+        print(f'Publication date unchanged ({source_day}); checking values.', flush=True)
     incoming = {r['currency']: r for r in extracted}
     merged = []
     for code in CURRENCIES:

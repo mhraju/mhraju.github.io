@@ -11,8 +11,8 @@
 
 (function () {
 	var loaderStartedAt = Date.now();
-	var minimumDisplayTime = 6000;
-	var safetyTimeout = 8000;
+	var minimumDisplayTime = 3000;
+	var safetyTimeout = 6000;
 	var loaderClosed = false;
 
 	function closeLoader() {

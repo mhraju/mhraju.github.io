@@ -4,7 +4,7 @@ name: Update Card Manager BD Bangladesh Bank rates
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 3,8,12 * * 1-5'
+    - cron: '23 3,8,12 * * 1-5'
 
 permissions:
   contents: write

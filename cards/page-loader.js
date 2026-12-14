@@ -6,7 +6,7 @@
   try{overlay.classList.toggle('cm-loading-dark',localStorage.getItem('cm-theme')==='dark')}catch(_){}
   let closed=false;
   const start=Date.now();
-  const MIN_VISIBLE_MS=2000;
+  const MIN_VISIBLE_MS=3000;
   const MAX_VISIBLE_MS=4000;
   function close(){
     if(closed)return;

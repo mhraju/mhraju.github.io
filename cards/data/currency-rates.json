@@ -3,27 +3,27 @@
   "source_url": "https://www.bb.org.bd/en/index.php/econdata/exchangerate",
   "rate_type": "USD/BDT interbank bid/ask; BDT cross rates bid/ask",
   "unit": "BDT per 1 unit of foreign currency",
-  "source_date": "2026-12-21",
-  "checked_at": "2026-12-21T10:56:19+00:00",
+  "source_date": "2026-12-22",
+  "checked_at": "2026-12-22T10:31:52+00:00",
   "status": "official_source_checked",
   "rates": [
     {
       "currency": "USD",
       "buy": 124.98,
       "sell": 124.98,
-      "source_date": "2026-12-21"
+      "source_date": "2026-12-22"
     },
     {
       "currency": "EUR",
-      "buy": 133.2912,
-      "sell": 133.3162,
-      "source_date": "2026-12-21"
+      "buy": 133.6911,
+      "sell": 133.7411,
+      "source_date": "2026-12-22"
     },
     {
       "currency": "GBP",
       "buy": 159.612,
-      "sell": 159.6245,
-      "source_date": "2026-12-21"
+      "sell": 159.6495,
+      "source_date": "2026-12-22"
     }
   ]
 }
